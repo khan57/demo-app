@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <title>ZKOP | Privacy-First EVM Blockchain</title>
+    <meta
+        name="description"
+        content="zkop brings modular infrastructure, zero-fee cross-chain bridges, and built-in privacy toggles."
+    />
+    <meta property="og:title" content="ZKOP" />
+    <meta
+        property="og:description"
+        content="zkop brings modular infrastructure, zero-fee cross-chain bridges, and built-in privacy toggles."
+    />
+    <meta property="og:url" content="https://zkop.org/" />
+    <meta property="og:type" content="website" />
+    <meta
+        property="og:image"
+        content="https://res.cloudinary.com/drt6vurtt/image/upload/c_pad,w_300/v1758093288/zkop/urlpreview_rbx2md.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ZKOP" />
+    <meta
+        name="twitter:description"
+        content="zkop brings modular infrastructure, zero-fee cross-chain bridges, and built-in privacy toggles."
+    />
+    <meta
+        name="twitter:image"
+        content="https://res.cloudinary.com/drt6vurtt/image/upload/c_pad,w_300/v1758093288/zkop/urlpreview_rbx2md.png"
+    />
+    <meta name="twitter:url" content="https://zkop.org/" />
+
+    <link rel="preload" as="image" href="https://zkop.org/assets/landing/banner/bannerbg.webp" />
+    <link rel="stylesheet" href="https://zkop.org/_next/static/css/e6eba22f490b3dd5.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <section class="main-navbar">
+        <div class="navbar-container">
+            <div class="parent">
+                <div class="left-side">
+                    <div class="progress-div">
+                        <div class="trackscroller" id="trackscroller" style="width: 0%; height: 100%"></div>
+                        <a href="/" class="main-logo" id="mainLogo" aria-label="ZKOP Home">
+                            <img src="https://zkop.org/logo.svg" alt="zkop logo" width="40" height="33" />
+                        </a>
+                        <img
+                            src="https://zkop.org/hoverlogo.png"
+                            alt="img"
+                            class="img-fluid hoverlogo"
+                            id="hoverlogo"
+                            style="opacity: 0"
+                        />
+                    </div>
+                </div>
+
+                <div class="right-side">
+                    <div class="main-links">
+                        <a href="/" scroll="false">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#features">Features</a>
+                        <a href="#zkop-vault">zkopVault</a>
+                        <a href="#developers">Developers</a>
+                        <a href="#roadmap">Roadmap</a>
+                    </div>
+
+                    <a id="openMenuBtn" aria-label="Open menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 5H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M4 19H20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <aside class="offcanvas offcanvas-start mainsidebar" id="mainsidebar" aria-hidden="true">
+        <div class="offcanvas-header mainsidebar-header">
+            <div class="progress-div">
+                <div class="left-side">
+                    <div class="trackscroller" id="sidebarTrackscroller" style="width: 0%; height: 100%"></div>
+                    <a href="/" class="main-logo" id="sidebarLogo" aria-label="ZKOP Home">
+                        <img src="https://zkop.org/logo.svg" alt="zkop logo" width="40" height="33" />
+                    </a>
+                    <img
+                        src="https://zkop.org/hoverlogo.png"
+                        alt="img"
+                        class="img-fluid hoverlogo"
+                        id="sidebarHoverlogo"
+                        style="opacity: 0"
+                    />
+                </div>
+
+                <button class="btn-closee" id="closeMenuBtn" aria-label="Close menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 6L6 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M6 6L18 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="offcanvas-body">
+            <div class="canvas_body">
+                <a href="/"><p class="nav-link">Home</p></a>
+                <a href="#about"><p class="nav-link">About</p></a>
+                <a href="#features"><p class="nav-link">Features</p></a>
+                <a href="#zkop-vault"><p class="nav-link">zkopVault</p></a>
+                <a href="#developers"><p class="nav-link">Developers</p></a>
+                <a href="#roadmap"><p class="nav-link">Roadmap</p></a>
+            </div>
+        </div>
+    </aside>
+    <div class="offcanvas-backdrop fade" id="sidebarBackdrop" hidden></div>
+
+    <div id="__next">
+        <div>
+            <section class="main-banner">
+                <img
+                    src="https://zkop.org/assets/landing/banner/bannerbg.webp"
+                    alt="img"
+                    class="img-fluid bannerbgshadow"
+                    loading="lazy"
+                    decoding="async"
+                />
+
+                <video
+                    class="main-banner-video"
+                    muted
+                    playsinline
+                    autoplay
+                    loop
+                    preload="none"
+                    poster="https://zkop.org/assets/landing/banner/bannerbg.webp"
+                    width="100%"
+                    id="myVideo"
+                >
+                    <source
+                        src="https://res.cloudinary.com/drt6vurtt/video/upload/v1758093165/zkop/zkop_wz08fv.mp4"
+                        type="video/mp4"
+                    />
+                </video>
+
+                <div class="custom-container">
+                    <h1>
+                        <span class="upper-left">The Privacy <br /> First</span>
+                        <span class="bottom-right">EVM <br /> Blockchain</span>
+                    </h1>
+
+                    <div class="bottom-heading">
+                        <p>
+                            zkop brings modular infrastructure, zero-fee cross-chain bridges, and built-in privacy
+                            toggles to empower developers and users alike.
+                        </p>
+
+                        <div class="twice-btns">
+                            <a class="btn-white" rel="noopener noreferrer" href="/">Build with zkop</a>
+                            <a class="btn-black" rel="noopener noreferrer" href="/">Explore Docs</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section" id="about">
+                <div class="custom-container">
+                    <div class="parent">
+                        <div class="left-side">
+                            <div class="main-heading">
+                                <div class="common-title">
+                                    <h3>About zkop</h3>
+                                </div>
+                                <h2>Next-Gen EVM for Builders &amp; Privacy Seekers</h2>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <p class="para">
+                                zkop is an EVM-compatible blockchain built for a future where privacy and scalability
+                                go hand in hand. With modular design, on-chain governance, and developer-first toolkits,
+                                zkop ensures performance and decentralization without compromise.
+                            </p>
+
+                            <div class="bottom-cards">
+                                <div class="single-card">
+                                    <img src="https://zkop.org/assets/landing/about/card-bg.png" alt="img" class="img-fluid" loading="lazy" />
+                                    <h6>12,000+ TPS</h6>
+                                    <p>Transactions per second</p>
+                                </div>
+
+                                <div class="single-card">
+                                    <img src="https://zkop.org/assets/landing/about/card-bg.png" alt="img" class="img-fluid" loading="lazy" />
+                                    <h6>0.2s Finality</h6>
+                                    <p>Ultra-fast confirmations</p>
+                                </div>
+
+                                <div class="single-card">
+                                    <img src="https://zkop.org/assets/landing/about/card-bg.png" alt="img" class="img-fluid" loading="lazy" />
+                                    <h6>5,000+ Devs</h6>
+                                    <p>Building on zkop</p>
+                                </div>
+
+                                <div class="single-card">
+                                    <img src="https://zkop.org/assets/landing/about/card-bg.png" alt="img" class="img-fluid" loading="lazy" />
+                                    <h6>99.9% Uptime</h6>
+                                    <p>Reliable &amp; secure</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section1">
+                <video class="main-about-video" muted playsinline autoplay loop width="100%" id="aboutVideo">
+                    <source src="https://zkop.org/assets/landing/about/zkop.mp4" type="video/mp4" />
+                </video>
+
+                <div class="custom-container">
+                    <div class="parent">
+                        <div class="right-side">
+                            <div class="main-content">
+                                <div class="common-title">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="23" viewBox="0 0 22 23" fill="none" aria-hidden="true">
+                                        <path
+                                            d="M10.0989 2.88655C10.1382 2.67626 10.2498 2.48634 10.4143 2.34967C10.5789 2.213 10.7861 2.13818 11 2.13818C11.2139 2.13818 11.4211 2.213 11.5856 2.34967C11.7502 2.48634 11.8618 2.67626 11.9011 2.88655L12.8645 7.98138C12.9329 8.3436 13.1089 8.67678 13.3696 8.93744C13.6302 9.19809 13.9634 9.37412 14.3256 9.44255L19.4205 10.406C19.6308 10.4452 19.8207 10.5568 19.9574 10.7214C20.094 10.8859 20.1688 11.0931 20.1688 11.307C20.1688 11.521 20.094 11.7281 19.9574 11.8927C19.8207 12.0573 19.6308 12.1689 19.4205 12.2081L14.3256 13.1715C13.9634 13.24 13.6302 13.416 13.3696 13.6767C13.1089 13.9373 12.9329 14.2705 12.8645 14.6327L11.9011 19.7275C11.8618 19.9378 11.7502 20.1277 11.5856 20.2644C11.4211 20.4011 11.2139 20.4759 11 20.4759C10.7861 20.4759 10.5789 20.4011 10.4143 20.2644C10.2498 20.1277 10.1382 19.9378 10.0989 19.7275L9.13548 14.6327C9.06705 14.2705 8.89102 13.9373 8.63037 13.6767C8.36971 13.416 8.03653 13.24 7.67431 13.1715L2.57948 12.2081C2.3692 12.1689 2.17927 12.0573 2.0426 11.8927C1.90593 11.7281 1.83112 11.521 1.83112 11.307C1.83112 11.0931 1.90593 10.8859 2.0426 10.7214C2.17927 10.5568 2.3692 10.4452 2.57948 10.406L7.67431 9.44255C8.03653 9.37412 8.36971 9.19809 8.63037 8.93744C8.89102 8.67678 9.06705 8.3436 9.13548 7.98138L10.0989 2.88655Z"
+                                            stroke="white"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                    <h3>About zkop</h3>
+                                </div>
+
+                                <h2>Secure. Scalable. Sustainable.</h2>
+
+                                <div class="box-bg">
+                                    <img src="https://zkop.org/assets/landing/about/boxbg.png" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>
+                                        zkop is powered by a Proof-of-Stake consensus that ensures network security while
+                                        minimizing energy use. Token holders can participate in governance, staking, and
+                                        liquidity provisioning.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vault-section" id="zkop-vault">
+                <div class="custom-container">
+                    <div class="main-heading">
+                        <div class="left-side">
+                            <div class="common-title">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="23" viewBox="0 0 22 23" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M10.099 2.88655C10.1382 2.67626 10.2498 2.48634 10.4144 2.34967C10.5789 2.213 10.7861 2.13818 11 2.13818C11.214 2.13818 11.4211 2.213 11.5857 2.34967C11.7503 2.48634 11.8618 2.67626 11.9011 2.88655L12.8645 7.98138C12.933 8.3436 13.109 8.67678 13.3696 8.93744C13.6303 9.19809 13.9635 9.37412 14.3257 9.44255L19.4205 10.406C19.6308 10.4452 19.8207 10.5568 19.9574 10.7214C20.0941 10.8859 20.1689 11.0931 20.1689 11.307C20.1689 11.521 20.0941 11.7281 19.9574 11.8927C19.8207 12.0573 19.6308 12.1689 19.4205 12.2081L14.3257 13.1715C13.9635 13.24 13.6303 13.416 13.3696 13.6767C13.109 13.9373 12.933 14.2705 12.8645 14.6327L11.9011 19.7275C11.8618 19.9378 11.7503 20.1277 11.5857 20.2644C11.4211 20.4011 11.214 20.4759 11 20.4759C10.7861 20.4759 10.5789 20.4011 10.4144 20.2644C10.2498 20.1277 10.1382 19.9378 10.099 19.7275L9.13554 14.6327C9.06711 14.2705 8.89109 13.9373 8.63043 13.6767C8.36977 13.416 8.03659 13.24 7.67437 13.1715L2.57954 12.2081C2.36926 12.1689 2.17934 12.0573 2.04266 11.8927C1.90599 11.7281 1.83118 11.521 1.83118 11.307C1.83118 11.0931 1.90599 10.8859 2.04266 10.7214C2.17934 10.5568 2.36926 10.4452 2.57954 10.406L7.67437 9.44255C8.03659 9.37412 8.36977 9.19809 8.63043 8.93744C8.89109 8.67678 9.06711 8.3436 9.13554 7.98138L10.099 2.88655Z"
+                                        stroke="black"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                                <h3>zkopVault</h3>
+                            </div>
+                            <h2>On-Chain Privacy, Redefined</h2>
+                        </div>
+
+                        <p class="para">
+                            zkopVault lets users encrypt their digital assets, send them on-chain, and enable
+                            recipients to decrypt securely. Whether protecting sensitive transfers, safeguarding
+                            holdings, or experimenting with private dApps - zkopVault brings true privacy to the EVM ecosystem.
+                        </p>
+                    </div>
+
+                    <div class="bottom-vault-flow">
+                        <img src="https://zkop.org/assets/landing/vault/vaultbg.png" alt="img" class="img-fluid vaultbg desktop-only" loading="lazy" />
+                        <img src="https://zkop.org/assets/landing/vault/track.png" alt="img" class="img-fluid trackcenter desktop-only" loading="lazy" />
+
+                        <div class="mobile-wrapper mobile-only">
+                            <img src="https://zkop.org/assets/landing/vault/trackmbl.png" alt="img" class="img-fluid" loading="lazy" />
+                            <div class="multi-dots-mobile">
+                                <span class="whitedot whitedot1"></span>
+                                <span class="whitedot whitedot2"></span>
+                                <span class="whitedot whitedot3"></span>
+                                <span class="blackdot blackdot1"></span>
+                                <span class="blackdot blackdot2"></span>
+                                <span class="blackdot blackdot3"></span>
+                            </div>
+                        </div>
+
+                        <div class="multi-dots desktop-only">
+                            <span class="whitedot whitedot1"></span>
+                            <span class="whitedot whitedot2"></span>
+                            <span class="whitedot whitedot3"></span>
+                            <span class="blackdot blackdot1"></span>
+                            <span class="blackdot blackdot2"></span>
+                            <span class="blackdot blackdot3"></span>
+                        </div>
+
+                        <div class="center-circle">
+                            <img src="https://zkop.org/assets/landing/vault/circleinsidelogo.svg" alt="img" class="img-fluid" loading="lazy" />
+                        </div>
+
+                        <div class="parent">
+                            <div class="left-side">
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/crypto.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>Crypto</p>
+                                </div>
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/nft.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>NFT</p>
+                                </div>
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/data.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>Data</p>
+                                </div>
+                            </div>
+
+                            <div class="right-side">
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/privacy.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>Privacy</p>
+                                </div>
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/security.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>Security</p>
+                                </div>
+                                <div class="single-icon">
+                                    <img src="https://zkop.org/assets/landing/vault/payments.svg" alt="img" class="img-fluid" loading="lazy" />
+                                    <p>Payments</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="feature-section" id="features">
+                <img src="https://zkop.org/assets/landing/features/feature-bg.png" alt="img" class="img-fluid feature-bg" loading="lazy" />
+
+                <div class="custom-container">
+                    <div class="main-heading">
+                        <div class="common-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="23" height="22" viewBox="0 0 23 22" fill="none" aria-hidden="true">
+                                <path
+                                    d="M10.599 2.57942C10.6382 2.36914 10.7498 2.17921 10.9144 2.04254C11.0789 1.90587 11.2861 1.83105 11.5 1.83105C11.714 1.83105 11.9211 1.90587 12.0857 2.04254C12.2503 2.17921 12.3618 2.36914 12.4011 2.57942L13.3645 7.67425C13.433 8.03647 13.609 8.36965 13.8696 8.63031C14.1303 8.89096 14.4635 9.06699 14.8257 9.13542L19.9205 10.0988C20.1308 10.1381 20.3207 10.2497 20.4574 10.4143C20.5941 10.5788 20.6689 10.786 20.6689 10.9999C20.6689 11.2138 20.5941 11.421 20.4574 11.5856C20.3207 11.7501 20.1308 11.8617 19.9205 11.901L14.8257 12.8644C14.4635 12.9328 14.1303 13.1089 13.8696 13.3695C13.609 13.6302 13.433 13.9634 13.3645 14.3256L12.4011 19.4204C12.3618 19.6307 12.2503 19.8206 12.0857 19.9573C11.9211 20.094 11.714 20.1688 11.5 20.1688C11.2861 20.1688 11.0789 20.094 10.9144 19.9573C10.7498 19.8206 10.6382 19.6307 10.599 19.4204L9.63554 14.3256C9.56711 13.9634 9.39109 13.6302 9.13043 13.3695C8.86977 13.1089 8.53659 12.9328 8.17437 12.8644L3.07954 11.901C2.86926 11.8617 2.67934 11.7501 2.54266 11.5856C2.40599 11.421 2.33118 11.2138 2.33118 10.9999C2.33118 10.786 2.40599 10.5788 2.54266 10.4143C2.67934 10.2497 2.86926 10.1381 3.07954 10.0988L8.17437 9.13542C8.53659 9.06699 8.86977 8.89096 9.13043 8.63031C9.39109 8.36965 9.56711 8.03647 9.63554 7.67425L10.599 2.57942Z"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <h3>Core Features</h3>
+                        </div>
+                        <h2>Why Build on zkop?</h2>
+                        <p>
+                            From zero-fee bridges to privacy toggles and ready-to-use SDKs, zkop offers a complete
+                            toolkit for building scalable, secure, and user-friendly dApps - without compromising on decentralization.
+                        </p>
+                    </div>
+
+                    <div class="bottom-cards">
+                        <div class="single-card">
+                            <img src="https://zkop.org/assets/landing/features/zerofee-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                            <h6>Zero-Fee Bridges</h6>
+                            <p>Seamlessly move assets across chains without gas fees, enabling fast, efficient, and low-cost transactions.</p>
+                        </div>
+
+                        <div class="twice-cards">
+                            <div class="single-card">
+                                <img src="https://zkop.org/assets/landing/features/privacy-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                                <h6>Privacy Toggles</h6>
+                                <p>Users control when their data and transactions are encrypted, giving full flexibility while maintaining strong privacy protections.</p>
+                            </div>
+                            <div class="single-card">
+                                <img src="https://zkop.org/assets/landing/features/proof-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                                <h6>Proof-of-Stake Consensus</h6>
+                                <p>An energy-efficient validation system that secures the network while supporting scalable and sustainable performance.</p>
+                            </div>
+                        </div>
+
+                        <div class="twice-cards">
+                            <div class="single-card">
+                                <img src="https://zkop.org/assets/landing/features/onchain-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                                <h6>On-Chain Governance</h6>
+                                <p>Community-driven governance with secure on-chain voting ensures fairness and accountability.</p>
+                            </div>
+                            <div class="single-card">
+                                <img src="https://zkop.org/assets/landing/features/developer-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                                <h6>Developer SDKs &amp; Toolkits</h6>
+                                <p>Ready-to-use SDKs and libraries that help developers build and launch dApps faster and easier.</p>
+                            </div>
+                        </div>
+
+                        <div class="single-card">
+                            <img src="https://zkop.org/assets/landing/features/integrated-icon.svg" alt="img" class="img-fluid" loading="lazy" />
+                            <h6>Integrated Wallet Suite</h6>
+                            <p>A secure multi-chain wallet that simplifies onboarding while ensuring safe and seamless asset management.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="roadmap-section" id="roadmap">
+                <img src="https://zkop.org/assets/landing/roadmap/roadmap-bg.png" alt="img" class="img-fluid roadmap-bg" loading="lazy" />
+
+                <div class="custom-container">
+                    <div class="main-heading">
+                        <div class="common-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="23" height="22" viewBox="0 0 23 22" fill="none" aria-hidden="true">
+                                <path
+                                    d="M10.599 2.57942C10.6382 2.36914 10.7498 2.17921 10.9144 2.04254C11.0789 1.90587 11.2861 1.83105 11.5 1.83105C11.714 1.83105 11.9211 1.90587 12.0857 2.04254C12.2503 2.17921 12.3618 2.36914 12.4011 2.57942L13.3645 7.67425C13.433 8.03647 13.609 8.36965 13.8696 8.63031C14.1303 8.89096 14.4635 9.06699 14.8257 9.13542L19.9205 10.0988C20.1308 10.1381 20.3207 10.2497 20.4574 10.4143C20.5941 10.5788 20.6689 10.786 20.6689 10.9999C20.6689 11.2138 20.5941 11.421 20.4574 11.5856C20.3207 11.7501 20.1308 11.8617 19.9205 11.901L14.8257 12.8644C14.4635 12.9328 14.1303 13.1089 13.8696 13.3695C13.609 13.6302 13.433 13.9634 13.3645 14.3256L12.4011 19.4204C12.3618 19.6307 12.2503 19.8206 12.0857 19.9573C11.9211 20.094 11.714 20.1688 11.5 20.1688C11.2861 20.1688 11.0789 20.094 10.9144 19.9573C10.7498 19.8206 10.6382 19.6307 10.599 19.4204L9.63554 14.3256C9.56711 13.9634 9.39109 13.6302 9.13043 13.3695C8.86977 13.1089 8.53659 12.9328 8.17437 12.8644L3.07954 11.901C2.86926 11.8617 2.67934 11.7501 2.54266 11.5856C2.40599 11.421 2.33118 11.2138 2.33118 10.9999C2.33118 10.786 2.40599 10.5788 2.54266 10.4143C2.67934 10.2497 2.86926 10.1381 3.07954 10.0988L8.17437 9.13542C8.53659 9.06699 8.86977 8.89096 9.13043 8.63031C9.39109 8.36965 9.56711 8.03647 9.63554 7.67425L10.599 2.57942Z"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                            <h3>Roadmap</h3>
+                        </div>
+                        <h2>The Journey Ahead</h2>
+                        <p>
+                            zkop is on a clear path to deliver a privacy-first blockchain for everyone. Each
+                            milestone strengthens our ecosystem, empowering builders, users, and communities worldwide.
+                        </p>
+                    </div>
+
+                    <div class="roadmap-content" id="roadmapContent">
+                        <span class="trackline" id="trackline"></span>
+
+                        <div class="first-map">
+                            <span class="dotwhite"></span>
+                            <div class="inner-content">
+                                <h6>Q3 - 2025</h6>
+                                <h4>Testnet Launch + zkVault Beta</h4>
+                            </div>
+                        </div>
+
+                        <div class="first-map">
+                            <span class="dotwhite"></span>
+                            <div class="inner-content">
+                                <h6>Q4 - 2025</h6>
+                                <h4>Mainnet Live + DEX Frontend</h4>
+                            </div>
+                        </div>
+
+                        <div class="first-map">
+                            <span class="dotwhite"></span>
+                            <div class="inner-content">
+                                <h6>Q1 - 2026</h6>
+                                <h4>Developer Grants Program</h4>
+                            </div>
+                        </div>
+
+                        <div class="first-map">
+                            <span class="dotwhite"></span>
+                            <div class="inner-content">
+                                <h6>Q2 - 2026</h6>
+                                <h4>Cross-Chain Integrations</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="build-section" id="developers">
+                <video class="main-build-video" muted playsinline autoplay loop preload="none" width="100%" id="myVideoBuild">
+                    <source src="https://zkop.org/assets/landing/build/buildbg-video.mp4" type="video/mp4" />
+                </video>
+
+                <img src="https://zkop.org/assets/landing/build/buildshadow.png" alt="img" class="img-fluid buildshadow" loading="lazy" />
+
+                <div class="custom-container">
+                    <div class="parent">
+                        <div class="left-side">
+                            <div class="common-title">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="23" viewBox="0 0 22 23" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M10.099 2.88655C10.1382 2.67626 10.2498 2.48634 10.4144 2.34967C10.5789 2.213 10.7861 2.13818 11 2.13818C11.214 2.13818 11.4211 2.213 11.5857 2.34967C11.7503 2.48634 11.8618 2.67626 11.9011 2.88655L12.8645 7.98138C12.933 8.3436 13.109 8.67678 13.3696 8.93744C13.6303 9.19809 13.9635 9.37412 14.3257 9.44255L19.4205 10.406C19.6308 10.4452 19.8207 10.5568 19.9574 10.7214C20.0941 10.8859 20.1689 11.0931 20.1689 11.307C20.1689 11.521 20.0941 11.7281 19.9574 11.8927C19.8207 12.0573 19.6308 12.1689 19.4205 12.2081L14.3257 13.1715C13.9635 13.24 13.6303 13.416 13.3696 13.6767C13.109 13.9373 12.933 14.2705 12.8645 14.6327L11.9011 19.7275C11.8618 19.9378 11.7503 20.1277 11.5857 20.2644C11.4211 20.4011 11.214 20.4759 11 20.4759C10.7861 20.4759 10.5789 20.4011 10.4144 20.2644C10.2498 20.1277 10.1382 19.9378 10.099 19.7275L9.13554 14.6327C9.06711 14.2705 8.89109 13.9373 8.63043 13.6767C8.36977 13.416 8.03659 13.24 7.67437 13.1715L2.57954 12.2081C2.36926 12.1689 2.17934 12.0573 2.04266 11.8927C1.90599 11.7281 1.83118 11.521 1.83118 11.307C1.83118 11.0931 1.90599 10.8859 2.04266 10.7214C2.17934 10.5568 2.36926 10.4452 2.57954 10.406L7.67437 9.44255C8.03659 9.37412 8.36977 9.19809 8.63043 8.93744C8.89109 8.67678 9.06711 8.3436 9.13554 7.98138L10.099 2.88655Z"
+                                        stroke="white"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                                <h3>zkopVault</h3>
+                            </div>
+                            <h2>Build the Future of Privacy with zkop</h2>
+                        </div>
+
+                        <div class="right-side">
+                            <p>
+                                Join a global movement of developers, investors, builders, and privacy advocates
+                                coming together to shape the future of secure, scalable, and truly decentralized
+                                applications.
+                            </p>
+
+                            <div class="twice-btns">
+                                <a class="btn-white" href="/">Build with zkop</a>
+                                <a class="btn-black" href="/">Explore Docs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="footer-section">
+                <div class="custom-container">
+                    <div class="parent">
+                        <div class="left-side">
+                            <h2>The Privacy First EVM Blockchain</h2>
+
+                            <div class="allright-reserved">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="29" height="34" viewBox="0 0 29 34" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M4.65812 11.5545V17.0052L0.000244141 14.3492V8.81925L14.2117 0.614258L28.4232 8.81925V14.3492L14.2117 22.6145V17.1241L23.686 11.5545L14.2117 6.08399L4.65812 11.5545Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        d="M23.7651 22.674V17.2233L28.423 19.8793V25.4093L14.2115 33.6143L4.57764e-05 25.4093V19.8793L14.2115 11.614V17.1044L4.7372 22.674L14.2115 28.1445L23.7651 22.674Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                                <p>2025 zkop. All right reserved.</p>
+                            </div>
+                        </div>
+
+                        <div class="right-side">
+                            <div class="links-parent">
+                                <div class="single-link">
+                                    <h6>About</h6>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">What is ZKOP?</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Road to Mainnet</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Our Team</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Privacy Policy</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Terms &amp; Conditions</a>
+                                </div>
+
+                                <div class="single-link">
+                                    <h6>Resources</h6>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">News &amp; Insight</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Media</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Research Papers</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Brand Assets</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="/">Docs</a>
+                                </div>
+
+                                <div class="single-link">
+                                    <h6>Elsewhere</h6>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://x.com/OfficialZkop">X</a>
+                                    <a target="_blank" rel="noopener noreferrer" href="https://t.me/ZkopCommunity">Telegram</a>
+                                </div>
+                            </div>
+
+                            <div class="allright-reserved">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="29" height="34" viewBox="0 0 29 34" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M4.65812 11.5545V17.0052L0.000244141 14.3492V8.81925L14.2117 0.614258L28.4232 8.81925V14.3492L14.2117 22.6145V17.1241L23.686 11.5545L14.2117 6.08399L4.65812 11.5545Z"
+                                        fill="white"
+                                    />
+                                    <path
+                                        d="M23.7651 22.674V17.2233L28.423 19.8793V25.4093L14.2115 33.6143L4.57764e-05 25.4093V19.8793L14.2115 11.614V17.1044L4.7372 22.674L14.2115 28.1445L23.7651 22.674Z"
+                                        fill="white"
+                                    />
+                                </svg>
+                                <p>2025 zkop. All right reserved.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="vectorzkop">
+                <div class="image-wrapper" style="--x: 0px; --y: 0px">
+                    <img
+                        src="https://zkop.org/assets/landing/footer/zkop.png"
+                        alt="img"
+                        class="img-fluid w-100"
+                        loading="lazy"
+                    />
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

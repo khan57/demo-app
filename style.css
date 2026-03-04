@@ -1,0 +1,73 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+}
+
+.main-navbar .parent .left-side {
+    max-width: 28.625vw;
+    width: 100%;
+    transform: rotateY(0deg);
+}
+
+.main-navbar .parent .left-side .progress-div .main-logo {
+    width: 4.25vw;
+}
+
+.main-navbar .parent .left-side .progress-div .hoverlogo {
+    pointer-events: none;
+}
+
+.main-navbar .parent .right-side {
+    opacity: 1;
+}
+
+#openMenuBtn {
+    display: none;
+}
+
+body.sidebar-open {
+    overflow: hidden;
+}
+
+.vectorzkop .image-wrapper {
+    will-change: transform;
+}
+
+.mobile-only {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .main-navbar .parent .left-side {
+        max-width: 100%;
+    }
+
+    .main-navbar .parent .left-side .progress-div .main-logo {
+        width: 68px;
+    }
+
+    #openMenuBtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 24px;
+        height: 24px;
+    }
+
+    .mobile-only {
+        display: block !important;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vectorzkop .image-wrapper {
+        transform: none !important;
+        transition: none !important;
+    }
+}
